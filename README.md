@@ -1,4 +1,4 @@
-# Attendance and Marks Correlation
+# Attendance and Marks Correlation — PRO-C106
 
 Compares days present with percentage marks, calculates their Pearson correlation using NumPy, and opens a Plotly scatter plot.
 
